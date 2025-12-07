@@ -201,25 +201,17 @@ Inventory stock for that item
 
 Progress Completed
 
-Backend API ✔
+Backend API 
+MongoDB Schema
+JWT auth & middleware
+Email service
+Add item
+Remove item
+Category filtering
+Cart and orders
 
-MongoDB Schema ✔
-
-JWT auth & middleware ✔
-
-Email service ✔
-
-Add item ✔
-
-Remove item ✔
-
-Category filtering ✔
-
-Cart and orders ✔
-
-Admin dashboard ✔
-
-Frontend integration ✔
+Admin dashboard 
+Frontend integration
 
 
 
